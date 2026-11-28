@@ -403,6 +403,14 @@
    "formato": "reel_torneo_sfida",
    "param": "7:023091-034027",
    "media_id": "18004942482045580"
+  },
+  {
+   "giorno": 16,
+   "slot": "sera",
+   "data": "2026-11-28",
+   "formato": "reel_storia",
+   "param": "Ivrea",
+   "media_id": "17919619017519670"
   }
  ],
  "commenti_gestiti": [],
