@@ -427,6 +427,14 @@
    "formato": "reel_torneo_sfida",
    "param": "8:015146-089017",
    "media_id": "17983123347069781"
+  },
+  {
+   "giorno": 17,
+   "slot": "sera",
+   "data": "2026-11-29",
+   "formato": "reel_accendiamo",
+   "param": "2026-11-29",
+   "media_id": "18134244161499150"
   }
  ],
  "commenti_gestiti": [],
