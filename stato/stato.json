@@ -411,6 +411,14 @@
    "formato": "reel_storia",
    "param": "Ivrea",
    "media_id": "17919619017519670"
+  },
+  {
+   "giorno": 17,
+   "slot": "mattina",
+   "data": "2026-11-29",
+   "formato": "reel_misterioso",
+   "param": "027033",
+   "media_id": "18082532615720440"
   }
  ],
  "commenti_gestiti": [],
