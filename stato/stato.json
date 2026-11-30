@@ -443,6 +443,14 @@
    "formato": "reel_misterioso",
    "param": "071056",
    "media_id": "18108813668633361"
+  },
+  {
+   "giorno": 18,
+   "slot": "reel",
+   "data": "2026-11-30",
+   "formato": "reel_torneo_sfida",
+   "param": "9:032006-100005",
+   "media_id": "17997113673110111"
   }
  ],
  "commenti_gestiti": [],
@@ -582,6 +590,13 @@
     "va": 0,
     "vb": 0,
     "v": "034027"
+   },
+   "8": {
+    "a": "015146",
+    "b": "089017",
+    "va": 0,
+    "vb": 0,
+    "v": "089017"
    }
   }
  },
@@ -589,6 +604,12 @@
   "0": {
    "istat": "058059",
    "nome": "Mentana",
+   "prov": "RM",
+   "voti": 1
+  },
+  "1": {
+   "istat": "058086",
+   "nome": "Rocca di Papa",
    "prov": "RM",
    "voti": 1
   }
