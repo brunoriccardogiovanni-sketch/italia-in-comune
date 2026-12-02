@@ -475,6 +475,14 @@
    "formato": "reel_torneo_sfida",
    "param": "10:037006-071024",
    "media_id": "18185438683438598"
+  },
+  {
+   "giorno": 20,
+   "slot": "mattina",
+   "data": "2026-12-02",
+   "formato": "reel_misterioso",
+   "param": "052006",
+   "media_id": "17910717345670629"
   }
  ],
  "commenti_gestiti": [],
