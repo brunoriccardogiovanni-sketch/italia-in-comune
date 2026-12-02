@@ -491,6 +491,14 @@
    "formato": "reel_torneo_sfida",
    "param": "11:087015-035033",
    "media_id": "17922569064547308"
+  },
+  {
+   "giorno": 20,
+   "slot": "sera",
+   "data": "2026-12-02",
+   "formato": "reel_cibo",
+   "param": "Alba",
+   "media_id": "17897768361434583"
   }
  ],
  "commenti_gestiti": [],
