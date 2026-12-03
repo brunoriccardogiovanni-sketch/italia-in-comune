@@ -499,6 +499,14 @@
    "formato": "reel_cibo",
    "param": "Alba",
    "media_id": "17897768361434583"
+  },
+  {
+   "giorno": 21,
+   "slot": "mattina",
+   "data": "2026-12-03",
+   "formato": "reel_misterioso",
+   "param": "015171",
+   "media_id": "18093172253264794"
   }
  ],
  "commenti_gestiti": [],
