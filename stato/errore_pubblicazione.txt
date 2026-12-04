@@ -1,13 +1,13 @@
 2026-12-04 22:11 · azione: pubblica sera
 
 Traceback (most recent call last):
-  File "/home/runner/work/italia-in-comune/italia-in-comune/bot/main.py", line 294, in recupera
-    try: pubblica(s, ig, g, slot)
-         ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/italia-in-comune/italia-in-comune/bot/main.py", line 250, in pubblica
-    mid = ig.reel(res["file"][0], res["didascalia"])
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/italia-in-comune/italia-in-comune/bot/instagram.py", line 51, in reel
-    if r.status_code >= 400: raise APIError(f"upload video: {r.text[:300]}")
-                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-bot.instagram.APIError: upload video: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+  File "/home/runner/work/italia-in-comune/italia-in-comune/bot/main.py", line 454, in <module>
+    if a == "pubblica": cmd_pubblica(sys.argv[2] if len(sys.argv) > 2 else os.environ.get("SLOT", "reel"))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/italia-in-comune/italia-in-comune/bot/main.py", line 307, in cmd_pubblica
+    ig = client(s); recupera(s, ig, da_fare)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/italia-in-comune/italia-in-comune/bot/main.py", line 299, in recupera
+    if errori: raise RuntimeError("Alcuni contenuti non sono usciti: " + " | ".join(errori))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Alcuni contenuti non sono usciti: carosello: POST 17841434997874637/media_publish: Application request limit reached (code 4) | sera: upload video: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
