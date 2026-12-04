@@ -523,6 +523,14 @@
    "formato": "reel_dove",
    "param": "081024",
    "media_id": "18134307187743526"
+  },
+  {
+   "giorno": 22,
+   "slot": "mattina",
+   "data": "2026-12-04",
+   "formato": "reel_misterioso",
+   "param": "072047",
+   "media_id": "18213253426369759"
   }
  ],
  "commenti_gestiti": [],
