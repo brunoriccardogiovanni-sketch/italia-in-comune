@@ -555,6 +555,14 @@
    "formato": "reel_torneo_sfida",
    "param": "14:010025-099014",
    "media_id": "18458703343132264"
+  },
+  {
+   "giorno": 23,
+   "slot": "sera",
+   "data": "2026-12-05",
+   "formato": "reel_storia",
+   "param": "Roscigno",
+   "media_id": "17876348901644476"
   }
  ],
  "commenti_gestiti": [],
