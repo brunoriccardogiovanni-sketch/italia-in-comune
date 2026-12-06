@@ -563,6 +563,14 @@
    "formato": "reel_storia",
    "param": "Roscigno",
    "media_id": "17876348901644476"
+  },
+  {
+   "giorno": 24,
+   "slot": "mattina",
+   "data": "2026-12-06",
+   "formato": "reel_misterioso",
+   "param": "026055",
+   "media_id": "17914020090589480"
   }
  ],
  "commenti_gestiti": [],
