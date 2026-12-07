@@ -587,6 +587,14 @@
    "formato": "reel_accendiamo",
    "param": "2026-12-06",
    "media_id": "18133695887491655"
+  },
+  {
+   "giorno": 25,
+   "slot": "mattina",
+   "data": "2026-12-07",
+   "formato": "reel_misterioso",
+   "param": "050004",
+   "media_id": "18141576376644635"
   }
  ],
  "commenti_gestiti": [],
