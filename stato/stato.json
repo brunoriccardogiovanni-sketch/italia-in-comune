@@ -603,6 +603,14 @@
    "formato": "carosello_gnomo",
    "param": "3",
    "media_id": "18662737486033081"
+  },
+  {
+   "giorno": 25,
+   "slot": "reel",
+   "data": "2026-12-07",
+   "formato": "reel_torneo_sfida",
+   "param": "16:059011-017029",
+   "media_id": "18127210144940744"
   }
  ],
  "commenti_gestiti": [],
@@ -791,6 +799,13 @@
     "va": 0,
     "vb": 1,
     "v": "099014"
+   },
+   "15": {
+    "a": "027042",
+    "b": "054039",
+    "va": 0,
+    "vb": 0,
+    "v": "054039"
    }
   }
  },
