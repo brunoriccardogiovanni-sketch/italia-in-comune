@@ -595,6 +595,14 @@
    "formato": "reel_misterioso",
    "param": "050004",
    "media_id": "18141576376644635"
+  },
+  {
+   "giorno": 25,
+   "slot": "carosello",
+   "data": "2026-12-07",
+   "formato": "carosello_gnomo",
+   "param": "3",
+   "media_id": "18662737486033081"
   }
  ],
  "commenti_gestiti": [],
@@ -797,6 +805,12 @@
    "istat": "058086",
    "nome": "Rocca di Papa",
    "prov": "RM",
+   "voti": 1
+  },
+  "2": {
+   "istat": "071056",
+   "nome": "Torremaggiore",
+   "prov": "FG",
    "voti": 1
   }
  }
