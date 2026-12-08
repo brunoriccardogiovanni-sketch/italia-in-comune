@@ -619,6 +619,14 @@
    "formato": "speciale_reel_storia",
    "param": "2026-12-07",
    "media_id": "18128852599929821"
+  },
+  {
+   "giorno": 26,
+   "slot": "mattina",
+   "data": "2026-12-08",
+   "formato": "reel_misterioso",
+   "param": "072014",
+   "media_id": "18117528056331673"
   }
  ],
  "commenti_gestiti": [],
