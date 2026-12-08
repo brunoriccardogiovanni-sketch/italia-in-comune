@@ -635,6 +635,14 @@
    "formato": "carosello_classifica",
    "param": "area_max",
    "media_id": "18378731182244816"
+  },
+  {
+   "giorno": 26,
+   "slot": "reel",
+   "data": "2026-12-08",
+   "formato": "reel_torneo_sfida",
+   "param": "17:048017-072006",
+   "media_id": "18016149200996017"
   }
  ],
  "commenti_gestiti": [],
@@ -830,6 +838,13 @@
     "va": 0,
     "vb": 0,
     "v": "054039"
+   },
+   "16": {
+    "a": "059011",
+    "b": "017029",
+    "va": 0,
+    "vb": 2,
+    "v": "017029"
    }
   }
  },
