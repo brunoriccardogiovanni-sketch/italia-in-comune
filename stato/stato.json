@@ -627,6 +627,14 @@
    "formato": "reel_misterioso",
    "param": "072014",
    "media_id": "18117528056331673"
+  },
+  {
+   "giorno": 26,
+   "slot": "carosello",
+   "data": "2026-12-08",
+   "formato": "carosello_classifica",
+   "param": "area_max",
+   "media_id": "18378731182244816"
   }
  ],
  "commenti_gestiti": [],
