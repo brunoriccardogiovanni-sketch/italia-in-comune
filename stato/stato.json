@@ -651,6 +651,14 @@
    "formato": "reel_forma",
    "param": "046007",
    "media_id": "18651351301027689"
+  },
+  {
+   "giorno": 27,
+   "slot": "mattina",
+   "data": "2026-12-09",
+   "formato": "reel_misterioso",
+   "param": "034020",
+   "media_id": "17973808577965748"
   }
  ],
  "commenti_gestiti": [],
