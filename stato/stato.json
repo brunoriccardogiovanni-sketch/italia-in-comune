@@ -667,6 +667,14 @@
    "formato": "carosello_provincia",
    "param": "PA",
    "media_id": "17958967179039768"
+  },
+  {
+   "giorno": 27,
+   "slot": "reel",
+   "data": "2026-12-09",
+   "formato": "reel_torneo_sfida",
+   "param": "18:001272-083048",
+   "media_id": "18112547345261194"
   }
  ],
  "commenti_gestiti": [],
@@ -869,6 +877,13 @@
     "va": 0,
     "vb": 2,
     "v": "017029"
+   },
+   "17": {
+    "a": "048017",
+    "b": "072006",
+    "va": 0,
+    "vb": 0,
+    "v": "048017"
    }
   }
  },
