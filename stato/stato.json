@@ -659,6 +659,14 @@
    "formato": "reel_misterioso",
    "param": "034020",
    "media_id": "17973808577965748"
+  },
+  {
+   "giorno": 27,
+   "slot": "carosello",
+   "data": "2026-12-09",
+   "formato": "carosello_provincia",
+   "param": "PA",
+   "media_id": "17958967179039768"
   }
  ],
  "commenti_gestiti": [],
