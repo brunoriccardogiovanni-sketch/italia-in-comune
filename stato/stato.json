@@ -675,6 +675,14 @@
    "formato": "reel_torneo_sfida",
    "param": "18:001272-083048",
    "media_id": "18112547345261194"
+  },
+  {
+   "giorno": 27,
+   "slot": "sera",
+   "data": "2026-12-09",
+   "formato": "reel_storia",
+   "param": "Sauris",
+   "media_id": "18608587228066253"
   }
  ],
  "commenti_gestiti": [],
