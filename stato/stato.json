@@ -691,6 +691,14 @@
    "formato": "reel_misterioso",
    "param": "061049",
    "media_id": "18123826801763793"
+  },
+  {
+   "giorno": 28,
+   "slot": "carosello",
+   "data": "2026-12-10",
+   "formato": "carosello_provincia",
+   "param": "AQ",
+   "media_id": "17982095237932303"
   }
  ],
  "commenti_gestiti": [],
