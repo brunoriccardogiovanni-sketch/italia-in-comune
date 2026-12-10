@@ -683,6 +683,14 @@
    "formato": "reel_storia",
    "param": "Sauris",
    "media_id": "18608587228066253"
+  },
+  {
+   "giorno": 28,
+   "slot": "mattina",
+   "data": "2026-12-10",
+   "formato": "reel_misterioso",
+   "param": "061049",
+   "media_id": "18123826801763793"
   }
  ],
  "commenti_gestiti": [],
