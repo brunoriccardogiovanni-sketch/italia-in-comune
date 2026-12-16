@@ -1,4 +1,4 @@
-2026-12-16 10:14 · azione: pubblica mattina
+2026-12-16 10:14 · azione: pubblica sera
 
 Traceback (most recent call last):
   File "/home/runner/work/italia-in-comune/italia-in-comune/bot/main.py", line 294, in recupera
